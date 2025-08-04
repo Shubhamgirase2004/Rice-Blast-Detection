@@ -1,0 +1,6 @@
+pandas
+requests
+questionary
+geopy
+scikit-learn
+python-dateutil
